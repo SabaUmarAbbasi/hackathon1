@@ -1,0 +1,669 @@
+/*
+ * Custom CSS for AI-Native Textbook: Physical AI & Humanoid Robotics
+ * This file is required by the Docusaurus configuration
+ */
+
+/* Enhanced color palette for better visual consistency */
+:root {
+  --ifm-color-primary: #6366f1;
+  --ifm-color-primary-dark: #4f46e5;
+  --ifm-color-primary-darker: #4338ca;
+  --ifm-color-primary-darkest: #3730a3;
+  --ifm-color-primary-light: #818cf8;
+  --ifm-color-primary-lighter: #a5b4fc;
+  --ifm-color-primary-lightest: #c7d2fe;
+  --ifm-color-secondary: #f1f5f9;
+  --ifm-color-success: #10b981;
+  --ifm-color-info: #0ea5e9;
+  --ifm-color-warning: #f59e0b;
+  --ifm-color-danger: #ef4444;
+  --ifm-color-purple: #8b5cf6;
+  --ifm-color-pink: #ec4899;
+  --ifm-color-teal: #14b8a6;
+  --ifm-color-orange: #f97316;
+  --ifm-code-font-size: 95%;
+  --ifm-font-family-base: 'Inter', 'Segoe UI', 'Roboto', 'Ubuntu', 'Cantarell', 'Noto Sans', sans-serif;
+  --ifm-font-size-base: 17px;
+  --ifm-line-height-base: 1.65;
+  --ifm-global-shadow: 0 4px 20px rgba(0, 0, 0, 0.08);
+  --ifm-global-radius: 10px;
+  --ifm-navbar-shadow: 0 2px 8px rgba(0, 0, 0, 0.06);
+  --ifm-footer-shadow: 0 -2px 8px rgba(0, 0, 0, 0.06);
+  --ifm-card-shadow: 0 6px 16px rgba(0, 0, 0, 0.06);
+  --ifm-content-padding-horizontal: 1.5rem;
+  --ifm-content-padding-vertical: 2rem;
+}
+
+/* Additional colorful gradients for enhanced appearance */
+:root {
+  --gradient-primary: linear-gradient(135deg, #667eea 0%, #764ba2 100%);
+  --gradient-secondary: linear-gradient(135deg, #f093fb 0%, #f5576c 100%);
+  --gradient-tertiary: linear-gradient(135deg, #4facfe 0%, #00f2fe 100%);
+  --gradient-success: linear-gradient(135deg, #43e97b 0%, #38f9d7 100%);
+  --gradient-warning: linear-gradient(135deg, #fa709a 0%, #fee140 100%);
+  --gradient-info: linear-gradient(135deg, #a6c0fe 0%, #f68084 100%);
+}
+
+/* Dark theme colors */
+html[data-theme='dark'] {
+  --ifm-color-primary: #3b82f6;
+  --ifm-color-primary-dark: #2563eb;
+  --ifm-color-primary-darker: #1d4ed8;
+  --ifm-color-primary-darkest: #1e3a8a;
+  --ifm-color-primary-light: #60a5fa;
+  --ifm-color-primary-lighter: #93c5fd;
+  --ifm-color-primary-lightest: #bfdbfe;
+  --ifm-color-secondary: #1e293b;
+  --ifm-background-color: #0f172a;
+  --ifm-background-surface-color: #1e293b;
+  --ifm-navbar-background-color: #0f172a;
+  --ifm-footer-background-color: #0f172a;
+}
+
+/* Enhanced typography for better readability */
+html {
+  font-feature-settings: 'liga' 1, 'calt' 1;
+  -webkit-font-smoothing: antialiased;
+  -moz-osx-font-smoothing: grayscale;
+  font-size: var(--ifm-font-size-base);
+  line-height: var(--ifm-line-height-base);
+}
+
+h1, h2, h3, h4, h5, h6 {
+  font-weight: 600;
+  line-height: 1.25;
+  margin-top: 1.75rem;
+  margin-bottom: 1.25rem;
+  color: var(--ifm-heading-color, var(--ifm-color-emphasis-900));
+  position: relative;
+}
+
+h1 {
+  font-size: 2.5rem;
+  letter-spacing: -0.02em;
+  margin-top: 2rem;
+}
+
+h2 {
+  font-size: 2rem;
+  border-bottom: 2px solid var(--ifm-color-emphasis-200);
+  padding-bottom: 0.75rem;
+  letter-spacing: -0.015em;
+  margin-top: 2.5rem;
+}
+
+h3 {
+  font-size: 1.5rem;
+  letter-spacing: -0.01em;
+}
+
+h4 {
+  font-size: 1.25rem;
+}
+
+h5 {
+  font-size: 1.1rem;
+}
+
+h6 {
+  font-size: 1rem;
+}
+
+p {
+  margin-bottom: 1.25rem;
+  line-height: var(--ifm-line-height-base);
+  color: var(--ifm-font-color-base);
+}
+
+/* Enhanced content containers */
+.markdown {
+  font-size: 1.05rem;
+}
+
+.markdown a {
+  text-decoration: none;
+  border-bottom: 1px solid var(--ifm-color-primary-light);
+  transition: all 0.2s ease;
+  position: relative;
+}
+
+.markdown a:hover {
+  border-bottom-color: var(--ifm-color-primary);
+  color: var(--ifm-color-primary);
+  text-decoration: none;
+}
+
+/* Enhanced blockquotes */
+blockquote {
+  border-left: 4px solid var(--ifm-color-primary);
+  background-color: var(--ifm-color-secondary);
+  padding: 1.25rem 1.75rem;
+  margin: 1.75rem 0;
+  border-radius: 0 var(--ifm-global-radius) var(--ifm-global-radius) 0;
+  font-style: italic;
+  position: relative;
+}
+
+blockquote::before {
+  content: "\201C";
+  font-size: 3rem;
+  position: absolute;
+  top: -10px;
+  left: 10px;
+  color: var(--ifm-color-primary-light);
+  opacity: 0.3;
+}
+
+/* Enhanced lists */
+ul, ol {
+  margin: 1.25rem 0;
+  padding-left: 1.5rem;
+}
+
+li {
+  margin-bottom: 0.5rem;
+}
+
+/* Enhanced code blocks */
+.codeBlockContainer_node_modules-\@docusaurus-theme-classic-lib-theme-CodeBlock-Container-styles-module {
+  border-radius: var(--ifm-global-radius);
+  overflow: hidden;
+  margin: 1.25rem 0;
+  box-shadow: var(--ifm-card-shadow);
+}
+
+/* Enhanced inline code */
+code {
+  background-color: var(--ifm-color-emphasis-100);
+  border-radius: 6px;
+  padding: 0.25rem 0.5rem;
+  font-size: 0.9em;
+  font-family: 'SFMono-Regular', 'Consolas', 'Liberation Mono', 'Menlo', monospace;
+  border: 1px solid var(--ifm-color-emphasis-200);
+}
+
+/* Enhanced tables */
+.table-wrapper {
+  overflow: auto;
+  margin: 1.75rem 0;
+  border-radius: var(--ifm-global-radius);
+  box-shadow: inset 0 0 0 1px var(--ifm-color-emphasis-200);
+  overflow-x: auto;
+}
+
+table {
+  border: none;
+  margin: 0;
+  width: 100%;
+  border-collapse: collapse;
+}
+
+table th, table td {
+  padding: 0.875rem;
+  border: 1px solid var(--ifm-color-emphasis-200);
+  border-left: none;
+  border-right: none;
+}
+
+table th {
+  background-color: var(--ifm-color-emphasis-100);
+  font-weight: 600;
+  color: var(--ifm-color-emphasis-900);
+}
+
+/* Enhanced content sections */
+.content-container {
+  max-width: 850px;
+  margin: 0 auto;
+  padding: var(--ifm-content-padding-vertical) var(--ifm-content-padding-horizontal);
+}
+
+/* Enhanced buttons */
+.button {
+  border-radius: var(--ifm-global-radius);
+  padding: 0.75rem 1.5rem;
+  font-weight: 500;
+  transition: all 0.2s ease;
+  border: none;
+  cursor: pointer;
+  font-size: 0.95rem;
+  box-shadow: var(--ifm-global-shadow);
+}
+
+.button:hover {
+  transform: translateY(-2px);
+  box-shadow: 0 6px 16px rgba(0, 0, 0, 0.12);
+}
+
+/* Enhanced cards */
+.card {
+  border: none;
+  box-shadow: var(--ifm-card-shadow);
+  border-radius: var(--ifm-global-radius);
+  transition: all 0.3s ease;
+  margin: 1.25rem 0;
+  overflow: hidden;
+}
+
+.card:hover {
+  box-shadow: 0 10px 25px rgba(0, 0, 0, 0.15);
+  transform: translateY(-3px);
+}
+
+/* Enhanced navbar */
+.navbar {
+  box-shadow: var(--ifm-navbar-shadow);
+  padding: 0.75rem 1rem;
+  background: var(--gradient-primary);
+  background-color: var(--ifm-navbar-background-color);
+}
+
+.navbar__item, .navbar__link {
+  border-radius: calc(var(--ifm-global-radius) * 0.8);
+  margin: 0 2px;
+  padding: 0.6rem 0.9rem;
+  transition: all 0.3s ease;
+  color: white !important;
+  font-weight: 500;
+  position: relative;
+  overflow: hidden;
+}
+
+.navbar__item::after, .navbar__link::after {
+  content: '';
+  position: absolute;
+  bottom: 0;
+  left: 50%;
+  width: 0;
+  height: 2px;
+  background: var(--ifm-color-pink);
+  transition: all 0.3s ease;
+  transform: translateX(-50%);
+}
+
+.navbar__item:hover::after, .navbar__link:hover::after {
+  width: 80%;
+}
+
+.navbar__item:hover, .navbar__link:hover {
+  background-color: rgba(255, 255, 255, 0.15);
+  transform: translateY(-2px);
+  box-shadow: 0 4px 12px rgba(0, 0, 0, 0.15);
+}
+
+/* Enhanced sidebar */
+.menu {
+  padding: 1.25rem;
+}
+
+.menu__list {
+  margin-bottom: 0;
+}
+
+.menu__link {
+  border-radius: calc(var(--ifm-global-radius) * 0.8);
+  margin: 3px 0;
+  transition: all 0.2s ease;
+  padding: 0.65rem 0.9rem;
+}
+
+.menu__link--active {
+  font-weight: 600;
+  background-color: var(--ifm-color-emphasis-200);
+}
+
+/* Enhanced footer */
+.footer {
+  padding: 3.5rem 1rem 2.5rem;
+  box-shadow: var(--ifm-footer-shadow);
+}
+
+/* Enhanced responsive design */
+@media (min-width: 1200px) {
+  h1 { font-size: 2.75rem; }
+  h2 { font-size: 2.25rem; }
+  h3 { font-size: 1.75rem; }
+}
+
+@media (max-width: 996px) {
+  .container {
+    padding: 0 1.25rem;
+  }
+
+  h1 {
+    font-size: 2.25rem;
+  }
+
+  h2 {
+    font-size: 1.75rem;
+  }
+
+  h3 {
+    font-size: 1.35rem;
+  }
+
+  /* Mobile navbar improvements */
+  .navbar__items {
+    gap: 0.6rem;
+  }
+
+  .navbar__item, .navbar__link {
+    padding: 0.5rem 0.7rem;
+    margin: 0 1px;
+    font-size: 0.9rem;
+  }
+
+  /* Mobile sidebar improvements */
+  .menu {
+    padding: 1rem;
+  }
+
+  .menu__link {
+    padding: 0.6rem 0.8rem;
+    font-size: 0.9rem;
+  }
+
+  /* Mobile content improvements */
+  .docItemContainer {
+    padding: 0 0.75rem;
+  }
+}
+
+/* Tablet improvements */
+@media (min-width: 768px) and (max-width: 996px) {
+  .container {
+    padding: 0 1.5rem;
+  }
+
+  .navbar__item, .navbar__link {
+    padding: 0.55rem 0.8rem;
+  }
+
+  .menu {
+    padding: 1rem;
+  }
+}
+
+/* Additional mobile responsiveness */
+@media (max-width: 767px) {
+  .navbar-sidebar__brand {
+    padding: 1.25rem;
+  }
+
+  .navbar-sidebar__items {
+    padding: 0 1.25rem;
+  }
+
+  .sidebar {
+    padding: 0 1rem;
+  }
+
+  .pagination-nav__link {
+    padding: 1.25rem;
+  }
+
+  .card {
+    margin: 1rem 0;
+  }
+
+  .codeBlockContainer_node_modules-\@docusaurus-theme-classic-lib-theme-CodeBlock-Container-styles-module {
+    margin: 1.25rem 0;
+  }
+}
+
+/* Extra small devices */
+@media (max-width: 480px) {
+  .container {
+    padding: 0 1rem;
+  }
+
+  .navbar__item, .navbar__link {
+    padding: 0.45rem 0.6rem;
+    font-size: 0.85rem;
+  }
+
+  .menu__link {
+    padding: 0.55rem 0.7rem;
+    font-size: 0.85rem;
+  }
+
+  h1 {
+    font-size: 1.85rem;
+  }
+
+  h2 {
+    font-size: 1.5rem;
+  }
+
+  h3 {
+    font-size: 1.25rem;
+  }
+
+  .button {
+    padding: 0.6rem 1.1rem;
+    font-size: 0.9rem;
+  }
+
+  .alert {
+    padding: 0.9rem;
+  }
+}
+
+/* Enhanced accessibility features */
+.focusable {
+  outline: 2px solid var(--ifm-color-primary);
+  outline-offset: 2px;
+}
+
+/* Focus styles for better keyboard navigation */
+a:focus,
+button:focus,
+input:focus,
+textarea:focus,
+select:focus,
+[tabindex]:focus {
+  outline: 2px solid var(--ifm-color-primary);
+  outline-offset: 2px;
+  border-radius: 4px;
+}
+
+/* Focus visible for keyboard-only navigation */
+.js-focus-visible :focus:not(.focus-visible) {
+  outline: none;
+}
+
+.js-focus-visible .focus-visible {
+  outline: 2px solid var(--ifm-color-primary);
+  outline-offset: 2px;
+}
+
+/* High contrast mode support */
+@media (prefers-contrast: high) {
+  :root {
+    --ifm-color-emphasis-300: #000;
+    --ifm-color-emphasis-600: #000;
+  }
+
+  .navbar {
+    border-bottom: 2px solid var(--ifm-color-emphasis-300);
+  }
+
+  .menu__link--active {
+    border-left: 3px solid var(--ifm-color-primary);
+  }
+
+  /* Enhance contrast for text and backgrounds */
+  .navbar__link,
+  .menu__link,
+  .table-of-contents__link {
+    color: var(--ifm-color-emphasis-1000) !important;
+  }
+
+  .navbar__link:hover,
+  .menu__link:hover,
+  .table-of-contents__link:hover {
+    background-color: var(--ifm-color-emphasis-200) !important;
+  }
+
+  .button {
+    border: 2px solid var(--ifm-color-emphasis-1000) !important;
+  }
+}
+
+/* Reduced motion support */
+@media (prefers-reduced-motion: reduce) {
+  *,
+  *::before,
+  *::after {
+    animation-duration: 0.01ms !important;
+    animation-iteration-count: 1 !important;
+    transition-duration: 0.01ms !important;
+  }
+
+  .navbar__item:hover,
+  .navbar__link:hover,
+  .menu__list-item-collapsible:hover,
+  .table-of-contents__link:hover {
+    transition: none;
+  }
+
+  .actionButton:hover {
+    transform: none;
+  }
+
+  .card:hover {
+    box-shadow: var(--ifm-card-shadow);
+  }
+}
+
+/* Screen reader only content */
+.sr-only {
+  position: absolute !important;
+  width: 1px !important;
+  height: 1px !important;
+  padding: 0 !important;
+  margin: -1px !important;
+  overflow: hidden !important;
+  clip: rect(0, 0, 0, 0) !important;
+  white-space: nowrap !important;
+  border: 0 !important;
+}
+
+/* Skip to main content link for accessibility */
+.skip-to-main {
+  position: absolute;
+  top: -40px;
+  left: 6px;
+  background: var(--ifm-color-primary);
+  color: white;
+  padding: 8px;
+  z-index: 1000;
+  border-radius: 0 0 8px 8px;
+  text-decoration: none;
+  font-size: 0.875rem;
+}
+
+.skip-to-main:focus {
+  top: 6px;
+}
+
+/* Better focus indicators for interactive elements */
+.btn:focus,
+.button:focus,
+.pagination-nav__link:focus,
+.menu__link:focus {
+  box-shadow: 0 0 0 3px rgba(37, 99, 235, 0.3);
+}
+
+/* Enhanced code inline styling */
+.docusaurus-highlight-code-line {
+  background-color: rgba(0, 0, 0, 0.1);
+  display: block;
+  margin: 0 calc(-1 * var(--ifm-pre-padding));
+  padding: 0 var(--ifm-pre-padding);
+}
+
+html[data-theme='dark'] .docusaurus-highlight-code-line {
+  background-color: rgba(0, 0, 0, 0.3);
+}
+
+/* Enhanced mobile menu styling */
+.navbar-sidebar__item {
+  padding: 1.25rem;
+}
+
+/* Footer links enhancement */
+.footer__link-item:hover {
+  text-decoration: none;
+  transform: translateX(4px);
+  transition: transform 0.2s ease;
+}
+
+/* Enhanced hover states for better UX */
+.navbar__item:hover,
+.navbar__link:hover,
+.menu__list-item-collapsible:hover,
+.table-of-contents__link:hover {
+  transition: all 0.2s ease;
+}
+
+/* Enhanced content structure */
+.docItemContainer {
+  max-width: 900px;
+  margin: 0 auto;
+  padding: 0 1.5rem;
+}
+
+/* Enhanced sidebar navigation */
+.sidebar {
+  position: sticky;
+  top: 4rem;
+  align-self: flex-start;
+  height: calc(100vh - 4rem);
+  overflow-y: auto;
+  padding: 1.5rem 0;
+}
+
+/* Enhanced table of contents */
+.table-of-contents {
+  padding: 1rem 0;
+}
+
+.table-of-contents li {
+  margin-bottom: 0.5rem;
+}
+
+.table-of-contents__link {
+  display: block;
+  padding: 0.25rem 0.5rem;
+  border-radius: 4px;
+  transition: all 0.2s ease;
+}
+
+.table-of-contents__link:hover {
+  background-color: var(--ifm-color-emphasis-100);
+}
+
+/* Enhanced alerts and callout boxes */
+.alert {
+  border-radius: var(--ifm-global-radius);
+  margin: 1.5rem 0;
+  padding: 1.25rem;
+  box-shadow: var(--ifm-card-shadow);
+}
+
+.alert--info {
+  border-left-color: var(--ifm-color-info);
+}
+
+.alert--warning {
+  border-left-color: var(--ifm-color-warning);
+}
+
+.alert--success {
+  border-left-color: var(--ifm-color-success);
+}
+
+.alert--danger {
+  border-left-color: var(--ifm-color-danger);
+}

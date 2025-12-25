@@ -1,0 +1,21 @@
+.docItemContainer {
+  max-width: 100%;
+  margin: 0 auto;
+}
+
+.chapterActionsSection {
+  margin: 2rem 0;
+  padding: 0 1rem;
+}
+
+@media (min-width: 997px) {
+  .docItemContainer {
+    max-width: 100%;
+  }
+}
+
+@media (max-width: 996px) {
+  .chapterActionsSection {
+    padding: 0 0.5rem;
+  }
+}

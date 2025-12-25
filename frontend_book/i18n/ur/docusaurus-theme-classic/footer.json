@@ -1,0 +1,30 @@
+{
+  "link.title.Textbook": {
+    "message": "کتاب درس",
+    "description": "The title of the first footer column"
+  },
+  "link.title.Community": {
+    "message": "کمیونٹی",
+    "description": "The title of the second footer column"
+  },
+  "link.title.More": {
+    "message": "مزید",
+    "description": "The title of the third footer column"
+  },
+  "link.item.label.Introduction": {
+    "message": "تعارف",
+    "description": "The label of footer link pointing to the introduction page"
+  },
+  "link.item.label.Stack Overflow": {
+    "message": "اسٹیک اوریف لو",
+    "description": "The label of footer link pointing to Stack Overflow"
+  },
+  "link.item.label.Discord": {
+    "message": "ڈسکارڈ",
+    "description": "The label of footer link pointing to Discord"
+  },
+  "link.item.label.GitHub": {
+    "message": "گیتھب",
+    "description": "The label of footer link pointing to GitHub"
+  }
+}

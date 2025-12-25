@@ -1,0 +1,2 @@
+# This file exists to ensure the static directory is not empty
+# Docusaurus requires at least one file in the static directory for the glob pattern

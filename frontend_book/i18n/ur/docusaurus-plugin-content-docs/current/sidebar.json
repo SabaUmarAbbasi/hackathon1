@@ -1,0 +1,128 @@
+{
+  "tutorialSidebar": [
+    {
+      "type": "category",
+      "label": "صفحۂ اول",
+      "items": [
+        "intro"
+      ],
+      "collapsed": false
+    },
+    {
+      "type": "category",
+      "label": "ماڈیول 1: روبوٹک نروس سسٹم (ROS 2)",
+      "items": [
+        "module-1-ros2-nervous-system/intro-to-ros2",
+        {
+          "type": "category",
+          "label": "چیپٹر 1: ROS 2 کا تعارف",
+          "items": [
+            "module-1-ros2-nervous-system/intro-to-ros2"
+          ]
+        },
+        {
+          "type": "category",
+          "label": "چیپٹر 2: ROS 2 کے مواصلاتی نمونے",
+          "items": [
+            "module-1-ros2-nervous-system/ros2-communication"
+          ]
+        },
+        {
+          "type": "category",
+          "label": "چیپٹر 3: ہیومنوڈ روبوٹ URDF ماڈلز",
+          "items": [
+            "module-1-ros2-nervous-system/humanoid-urdf"
+          ]
+        }
+      ],
+      "collapsed": false
+    },
+    {
+      "type": "category",
+      "label": "ماڈیول 2: ڈیجیٹل ٹوئن (گزیبو اور یونٹی)",
+      "items": [
+        "module-2-digital-twin-simulation/digital-twins-intro",
+        {
+          "type": "category",
+          "label": "چیپٹر 1: ڈیجیٹل ٹوئنز کا تعارف",
+          "items": [
+            "module-2-digital-twin-simulation/digital-twins-intro"
+          ]
+        },
+        {
+          "type": "category",
+          "label": "چیپٹر 2: گزیبو کے ساتھ فزکس سیمولیشن",
+          "items": [
+            "module-2-digital-twin-simulation/physics-simulation-gazebo"
+          ]
+        },
+        {
+          "type": "category",
+          "label": "چیپٹر 3: یونٹی کے ساتھ وژولائزیشن",
+          "items": [
+            "module-2-digital-twin-simulation/visualization-unity"
+          ]
+        }
+      ],
+      "collapsed": false
+    },
+    {
+      "type": "category",
+      "label": "ماڈیول 3: AI روبوٹ بین (NVIDIA Isaac™)",
+      "items": [
+        "module-3-ai-robot-brain/index",
+        {
+          "type": "category",
+          "label": "چیپٹر 1: NVIDIA Isaac پلیٹ فارم کا جائزہ",
+          "items": [
+            "module-3-ai-robot-brain/chapter-1-nvidia-isaac-platform-overview"
+          ]
+        },
+        {
+          "type": "category",
+          "label": "چیپٹر 2: Isaac ROS کے ساتھ پرچیپشن اور نیویگیشن",
+          "items": [
+            "module-3-ai-robot-brain/chapter-2-perception-navigation-isaac-ros"
+          ]
+        },
+        {
+          "type": "category",
+          "label": "چیپٹر 3: Nav2 کے ساتھ ہیومنوڈ نیویگیشن",
+          "items": [
+            "module-3-ai-robot-brain/chapter-3-humanoid-navigation-nav2"
+          ]
+        }
+      ],
+      "collapsed": false
+    },
+    {
+      "type": "category",
+      "label": "ماڈیول 4: وژن-لینگویج-ایکشن (VLA)",
+      "items": [
+        "module-4-vla-physical-ai/index",
+        {
+          "type": "category",
+          "label": "چیپٹر 1: فزیکل AI کے لیے وژن-لینگویج-ایکشن",
+          "items": [
+            "module-4-vla-physical-ai/chapter-1-vision-language-action-physical-ai"
+          ]
+        },
+        {
+          "type": "category",
+          "label": "چیپٹر 2: LLMs کے ساتھ وائس ٹو ایکشن",
+          "items": [
+            "module-4-vla-physical-ai/chapter-2-voice-to-action-llms"
+          ]
+        },
+        {
+          "type": "category",
+          "label": "چیپٹر 3: کوگنیٹو پلاننگ - کیپسٹون ہیومنوڈ",
+          "items": [
+            "module-4-vla-physical-ai/chapter-3-cognitive-planning-capstone-humanoid"
+          ]
+        }
+      ],
+      "collapsed": false
+    }
+  ]
+}

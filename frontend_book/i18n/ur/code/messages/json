@@ -1,0 +1,38 @@
+{
+  "homepage.getStarted": {
+    "message": "شروع کریں - 5 منٹ ⏱️",
+    "description": "Get started button text on homepage"
+  },
+  "homepage.title": {
+    "message": "سے سلام {siteTitle}",
+    "description": "The homepage title"
+  },
+  "homepage.description": {
+    "message": "AI- native textbook: فزیکل AI اور ہیومنوڈ روبوٹکس",
+    "description": "The homepage description"
+  },
+  "homepage.features.physicalAI.title": {
+    "message": "فزیکل AI اور ہیومنوڈ روبوٹکس",
+    "description": "Title for the Physical AI & Humanoid Robotics feature"
+  },
+  "homepage.features.physicalAI.description": {
+    "message": "عملی ایپلی کیشنز اور حقیقی دنیا کی مثالوں کے ساتھ فزیکل AI کے اصولوں اور ہیومنوڈ روبوٹکس کا جامع احاطہ۔",
+    "description": "Description for the Physical AI & Humanoid Robotics feature"
+  },
+  "homepage.features.aiNative.title": {
+    "message": "AI- native انداز",
+    "description": "Title for the AI-Native Approach feature"
+  },
+  "homepage.features.aiNative.description": {
+    "message": "AI انضمام کے ساتھ زمین سے بنایا گیا، RAG- powered لرننگ اسسٹنٹس اور ذاتی نوعیت کی مواد ڈیلیوری کی خصوصیات۔",
+    "description": "Description for the AI-Native Approach feature"
+  },
+  "homepage.features.handsOn.title": {
+    "message": "ہاتھوں ہاتھ سیکھنا",
+    "description": "Title for the Hands-On Learning feature"
+  },
+  "homepage.features.handsOn.description": {
+    "message": "سمولیشن ماحول، عملی مشقیں، اور جامع سیکھنے کے لیے کیپسٹون پروجیکٹس کے ساتھ تعاملی ماڈیولز۔",
+    "description": "Description for the Hands-On Learning feature"
+  }
+}

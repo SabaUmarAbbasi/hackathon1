@@ -1,0 +1,179 @@
+# API Contract: Authentication System
+
+## Base URL
+`/api/auth`
+
+## Authentication Registration
+
+### POST /register
+Register a new user account with profile information.
+
+**Request**
+```json
+{
+  "email": "user@example.com",
+  "password": "securePassword123",
+  "software_experience": "intermediate",
+  "hardware_experience": "beginner"
+}
+```
+
+**Response (201 Created)**
+```json
+{
+  "success": true,
+  "user": {
+    "id": "uuid-string",
+    "email": "user@example.com"
+  },
+  "token": "jwt-token-string"
+}
+```
+
+**Error Response (400 Bad Request)**
+```json
+{
+  "error": "validation_error",
+  "message": "Invalid email format or password too weak"
+}
+```
+
+**Error Response (409 Conflict)**
+```json
+{
+  "error": "duplicate_email",
+  "message": "Email already registered"
+}
+```
+
+## Authentication Login
+
+### POST /login
+Authenticate a user and return a session token.
+
+**Request**
+```json
+{
+  "email": "user@example.com",
+  "password": "securePassword123"
+}
+```
+
+**Response (200 OK)**
+```json
+{
+  "success": true,
+  "user": {
+    "id": "uuid-string",
+    "email": "user@example.com"
+  },
+  "token": "jwt-token-string"
+}
+```
+
+**Error Response (401 Unauthorized)**
+```json
+{
+  "error": "invalid_credentials",
+  "message": "Invalid email or password"
+}
+```
+
+## Authentication Logout
+
+### POST /logout
+Invalidate the current user session.
+
+**Request Headers**
+```
+Authorization: Bearer {jwt-token-string}
+```
+
+**Response (200 OK)**
+```json
+{
+  "success": true
+}
+```
+
+**Error Response (401 Unauthorized)**
+```json
+{
+  "error": "unauthorized",
+  "message": "Invalid or expired token"
+}
+```
+
+## User Profile Management
+
+### GET /profile
+Retrieve the current user's profile information.
+
+**Request Headers**
+```
+Authorization: Bearer {jwt-token-string}
+```
+
+**Response (200 OK)**
+```json
+{
+  "success": true,
+  "profile": {
+    "user_id": "uuid-string",
+    "software_experience": "intermediate",
+    "hardware_experience": "beginner"
+  }
+}
+```
+
+**Error Response (401 Unauthorized)**
+```json
+{
+  "error": "unauthorized",
+  "message": "Invalid or expired token"
+}
+```
+
+### PUT /profile
+Update the current user's profile information.
+
+**Request Headers**
+```
+Authorization: Bearer {jwt-token-string}
+```
+
+**Request**
+```json
+{
+  "software_experience": "advanced",
+  "hardware_experience": "intermediate"
+}
+```
+
+**Response (200 OK)**
+```json
+{
+  "success": true,
+  "profile": {
+    "user_id": "uuid-string",
+    "software_experience": "advanced",
+    "hardware_experience": "intermediate"
+  }
+}
+```
+
+**Error Response (400 Bad Request)**
+```json
+{
+  "error": "validation_error",
+  "message": "Invalid experience level provided"
+}
+```
+
+**Error Response (401 Unauthorized)**
+```json
+{
+  "error": "unauthorized",
+  "message": "Invalid or expired token"
+}
+```
